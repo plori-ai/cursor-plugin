@@ -1,7 +1,7 @@
 {
   "name": "plori",
   "displayName": "Plori",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Search public X and Reddit posts, generate speech and images, render HTML scenes as videos and check Plori credits.",
   "author": {
     "name": "Plori",
