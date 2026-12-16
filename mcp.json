@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "plori": {
+      "url": "https://api.plori.ai/mcp"
+    }
+  }
+}

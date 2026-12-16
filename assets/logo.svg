@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+<style>
+  .ring { stroke: #0a0a0a; }
+  .stem { stroke: #65a30d; }
+  @media (prefers-color-scheme: dark) {
+    .ring { stroke: #fafafa; }
+    .stem { stroke: #a3e635; }
+  }
+</style>
+<path class="ring" d="M 42.8 50.9 A 36 36 0 1 0 85.2 50.9" stroke-width="16" stroke-linecap="round"/>
+<line class="stem" x1="64" y1="12" x2="64" y2="70" stroke-width="16" stroke-linecap="round"/>
+</svg>

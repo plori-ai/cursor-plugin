@@ -1,0 +1,16 @@
+{
+  "name": "plori",
+  "displayName": "Plori",
+  "version": "0.1.0",
+  "description": "Search public X and Reddit posts, generate speech and images, render HTML scenes as videos and check Plori credits.",
+  "author": {
+    "name": "Plori",
+    "email": "dev@plori.ai",
+    "url": "https://plori.ai"
+  },
+  "homepage": "https://plori.ai/mcp",
+  "repository": "https://github.com/plori-ai/cursor-plugin",
+  "license": "MIT",
+  "keywords": ["mcp", "search", "x", "reddit", "text-to-speech", "image-generation", "video-rendering"],
+  "logo": "assets/logo.svg"
+}
